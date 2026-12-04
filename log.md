@@ -5210,3 +5210,13 @@
 - concepts/브랜업-대시보드-현황.md
 - index.md
 - 프로젝트 13개, 업무 100건 동기화 완료
+
+## [2026-12-05] correction | TSonaX '52일 정지' 오판 정정 — `howwow25/frontend` 12-04 17:05 `8820a90` 로 개발 재개
+
+- **발견 경위:** 아침 브리핑 크론이 `git ls-remote` 로 **전체 브랜치**를 받아 각 브랜치의 커밋 날짜를 확인 → `howwow25/frontend` tip `8820a90` 의 author/committer date = **2026-12-04 17:05:57 +0900**. 기존 일일 크론은 `feat/minichart-tf-series-reconnect`·master 두 ref 의 SHA만 비교해 "52일째 신규 커밋 0"으로 기록했다(브랜치 목록에는 `8820a90` 을 적어 두고도 날짜를 확인하지 않음).
+- **실측:** bare clone(`--filter=blob:none`) 후 `git log` — `8820a90` 부모는 `e42d7c9`(master, 09-02) → master 에서 분기한 새 작업 브랜치. **36 files · +2,530/−210**, `feat(frontend,gateway): 클라이언트 로그인·TLS 인증서 고정·관리자 명령 (작업 중)`.
+- **내용:** `SharedLibrary/Auth`(PBKDF2-SHA256 210k·CertPin·LoginThrottle) · `gateway_front`(GatewayAuth·GatewayTls·AdminCommands·세션 상태기계) · `frontend`(LoginWindow·TcpClientService TLS·계정별 저장경로) · `backend`(경로 탈출 차단·Loopback 바인딩·패킷 상한).
+- **계획서:** `.claude/plan_client_login.md` → "구현 완료 · **서버 저장 종단 확인만 남음**"(승인 12-03). 검증 136/383/1532 테스트 전건 통과, gateway 시나리오 15/15, TLS 비용 +25%/MB(160MB/s 이상).
+- **미결 3건:** ① 실서버 종단 확인(운영 DB 부하로 개발 PC 미실시) ② MessagePack 3.1.4 High 3건 업그레이드 결정(보류) ③ gateway+frontend 동시 배포(구버전은 TLS 핸드셰이크에서 끊김). 운영 Server 2019 SChannel = TLS 1.2.
+- **파일 변경:** `concepts/tsonax.md`(헤더 정정 2건 · ⏸ 항목 재서술), `log.md`(본 엔트리)
+- **재발 방지:** TSonaX 진척 판정은 **`git ls-remote` 전체 ref + 각 ref 의 커밋 날짜**를 기준으로 한다. 두 개의 고정 ref 만 비교하는 방식은 금지.
