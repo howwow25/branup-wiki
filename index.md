@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
-> Last updated: 2026-12-05 | Total pages: 68 (channels 11 · entities 18 · concepts 26 · projects 13)
+> Last updated: 2026-12-06 | Total pages: 68 (channels 11 · entities 18 · concepts 26 · projects 13)
 
 ## Channels (Slack 채널별 지식 허브)
 

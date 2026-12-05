@@ -1,7 +1,7 @@
 ---
 title: TSonaX — 실시간 차트 분석 시스템
 created: 2026-07-15
-updated: 2026-12-05
+updated: 2026-12-06
 type: concept
 tags: [tech, developer, project, system, code, automation]
 sources: [branup-dashboard]
@@ -42,6 +42,7 @@ confidence: medium
 | ~~[TSonaX] 1차 배포~~ | 이향석 | 2026-09-28 | **✅ 완료 (09-29 12:39)** | 종료 |
 
 ## 연혁
+- **2026-12-06 (토)** — **대시보드 조회 불가(API 다운) · git 신규 커밋 0건.** Slack 전 채널 스캔에서 사람 메시지 **4일째 0건**(최신 12-02 09:27 `design-backup`)이므로 TSonaX 라인에 새 기록 없음. `git ls-remote git@github.com:eekek74/TSonaX.git` **7 ref 전건** 실측: `howwow25/frontend` **`8820a90`**(2026-12-04 17:05, 무변동) · `feat/minichart-tf-series-reconnect` `c6041cd`(10-14) · master·HEAD `e42d7c9`(09-02) · PR refs 3건 무변동 → **활성 브랜치 신규 커밋 0건(2일째 · '정지' 아님)**. `#841` 상태는 **API 장애로 확인 불가**(마지막 확정 = 12-05 '경과 2일'). → [[concepts/브랜업-대시보드-현황]]
 - **2026-12-05 (토)** — **대시보드 활성 1건 유지 · 그러나 그 1건이 경과 2일째다(코드는 52일째 정지).** `#841 [TSonaX] 대표님 추가 지표 요구사항 분석 -> 프로젝트 기간 측정`(이향석)은 **12-03 등록 이후 `updated_at` 12-03 09:19 그대로**, due 12-03 → **경과 2일**. 12-04(금) 전사는 **완료 5(전건 전경표) · 실등록 6 + 시리즈 2 · 경과 58→64**로 움직였지만 **TSonaX 항목의 진척·신규·완료는 0건**이다. 개발 브랜치 `feat/minichart-tf-series-reconnect` **신규 커밋 0건(52일째)** — `git ls-remote git@github.com:eekek74/TSonaX.git` 실측 tip **`c6041cd`**(2026-10-14 12:47) 무변동, master **`e42d7c9`**(09-02) 무변동, `howwow25/frontend` **`8820a90`** 무변동, PR refs(`pull/1`·`pull/2`·`pull/3`)도 변동 없음.
   - 📌 **사용자 판단 대기 23일째:** `#431`·`#201`(11-12 하드 삭제)의 재등록 여부는 여전히 미결. `#841`이 `#201`의 재등록인지 신규 요구인지도 **`related_tasks` 부재로 판별 불가**.
   - ⚠️ **'요구사항 분석' 1건이 경과로 넘어가면 이 라인은 다시 0건**이 된다. 다음 회차(12-06)에 `#841`이 처리되지 않으면 **보드 복귀는 3일 만에 '경과 1건'으로만 남는다** — 코드 진척 없이 보드만 경과로 채워지는 형태.
