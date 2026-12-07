@@ -1,7 +1,7 @@
 ---
 title: TSonaX — 실시간 차트 분석 시스템
 created: 2026-07-15
-updated: 2026-12-07
+updated: 2026-12-08
 type: concept
 tags: [tech, developer, project, system, code, automation]
 sources: [branup-dashboard]
@@ -11,6 +11,12 @@ confidence: medium
 # TSonaX
 
 > Ashton(이향석)이 개발 중인 실시간 주가 차트 분석 시스템. C#/.NET 기반.
+> 🟢 **2026-12-08: master가 96일 만에 움직였다 — `4a7f1a7`(2026-12-07 17:11).** `feat/minichart-tf-series-reconnect`와 master가 **동일 SHA**로 수렴했고, 10-14 이후 "54일 정지"로 기록돼 오던 tip `c6041cd` 가 **`4a7f1a7` 의 ancestor 로 확인**됐다 = **미니차트 TF 시리즈 브랜치가 본선에 합류**했다. 09-02 `e42d7c9` 대비 **56 커밋 · 350 파일 · +51,705/−883**(12-04 이후 신규는 2건):
+> - **`1cf1e8b`(12-03 13:30)** `feat(front,gateway,backend): 클라이언트 로그인 + TLS · 저장 경로 검사 · 서버 저장에 체결금액대별/X-Ray 창 포함 · 앱 아이콘` — 38 files · +2,672/−211, 시험 **sharedlibrary 183 · frontend 425 · backend 1,835**(12-04 브랜치 `8820a90` 작업이 본선 커밋으로 정리된 것).
+> - **`4a7f1a7`(12-07 17:11)** `feat(backend,gateway,front,supervisor): 방향성 변동 지표·필터 · 등락률 필터 · 시장종목 "주식선물 있는 종목" · 순간체결량 종목 클릭 · 정지 보초/할당 계측` — **117 files · +13,068/−299**, 시험 **backend 2,233 · gateway 366 · supervisor 175 · frontend 445 · sharedlibrary 186 전건 통과**. 내용: ① 방향성 변동 지표 4종(`DirZ`·`DirER`·`DirRVol`·`DirCP`) + 편집기 "방향성" 필터 그룹 4종(분봉·틱에서만 날짜 경계, 분봉 주기 2 이상은 값 없음) ② 등락률 필터(`ChangeRate` — 가격은 기본데이터 지표 경로에서 읽어 "전일 대비" 오판 수정) ③ 시장종목 다섯째 옵션 **"주식선물 있는 종목"**(게이트웨이가 부팅 때 t2522 수신 → `STKLIST` 레코드 **51→52B**) ④ 순간체결량 창 포착빈도 리스트 클릭 반응·그린 순서 유지 ⑤ 정지 보초(`BeatBoard`·`SentinelPolicy`·`StallSentinel`)·할당 계측(`AllocCoverage`).
+>   - ⚠️ **배포 순서 주의:** `STKLIST` 52B 때문에 **backend 를 먼저(또는 함께) 올린 뒤 게이트웨이**. 옛 backend 는 52B 를 **오류 없이 어긋나게 읽는다**(조용한 손상).
+>   - 📌 **남은 일(계획서 실측):** `.claude/plan_dir_filters_z_er_rvol_cp.md` = "구현 완료(미커밋) · **실시세 임계값 검증 + NXT 세션 정책(9.5절)이 남았다**" → 커밋됨, 잔여 2항 · `.claude/plan_red_screen10_indicators.md` = **계획안**(31컬럼 중 26 이식 가능 · 신규 5 + 데이터 3종, **등락률 필터만 구현**) · `.claude/plan_client_login.md` = **서버 저장 종단 확인**(backend 포함) 미실시.
+> - ⚠️ **`howwow25/frontend` `8820a90`(12-04 17:05)은 master 의 ancestor 가 아니다** — 같은 로그인/TLS 작업이 `1cf1e8b` 로 본선에 들어갔고 그 브랜치는 **미머지 상태로 남아 있다**(36 files · +2,530/−210). `#841` 이후 대시보드 TSonaX 업무는 **여전히 0건**(프로젝트 `[TSonaX] 대표님 추가 지표 구현` 연결 업무 0건 유지).
 > 🟢 **2026-12-07: TSonaX가 대시보드에서 '완료'로 닫히고, 최초의 TSonaX 프로젝트가 개설됐다.** ① `#841 [TSonaX] 대표님 추가 지표 요구사항 분석 → 프로젝트 기간 측정` **`closed_at=2026-12-06 22:04:59`** (due 12-03 → **+3일**, 리드타임 84.8시간, summary "추가 지표에 대한 기간 측정"). 11-12 하드 삭제(#431·#201) 이후 **22일 만에 TSonaX 업무가 '완료'로 종결된 첫 사례**다. ② 같은 세션에서 **프로젝트 `[TSonaX] 대표님 추가 지표 구현` 신설**(12-06, 상태 **계획**, 예상 종료 **2026-12-31**, 담당 미지정) — 대시보드 14개 프로젝트 중 **유일한 TSonaX 프로젝트**이며, 종전 13개는 전부 마케팅·노션·채용·물류 계열이었다. ③ 단 **연결된 업무 0건**이고 대시보드 활성 TSonaX 업무도 **0건**(#841 종결로 소멸)이라, **프로젝트 계층은 아직 작동하지 않는다**. ④ **git 신규 커밋은 0건(3일째)** — `howwow25/frontend` tip `8820a90`(2026-12-04 17:05) 무변동.
 > 🟢 **2026-12-05 정정: 개발은 '52일 정지'가 아니다** — 12-04 17:05 커밋 **`8820a90`** 이 브랜치 `howwow25/frontend`(master에서 분기)에 올라왔다. 36 files · **+2,530/−210**, `feat(frontend,gateway): 클라이언트 로그인·TLS 인증서 고정·관리자 명령 (작업 중)`. 계획서 `.claude/plan_client_login.md` = "구현 완료 · **서버 저장 종단 확인만 남음**"(승인 12-03), 단위테스트 136/383/1532 전건 통과·gateway 시나리오 15/15. 남은 일 ① 실서버 종단 확인 ② **MessagePack 3.1.4 High 3건 업그레이드 결정**(보류) ③ gateway+frontend **동시 배포**(구버전은 TLS 핸드셰이크에서 끊김). 운영 Server 2019 는 TLS 1.2 로 맺어짐. → 과거 관측이 `feat/minichart-tf-series-reconnect`·master 두 ref 만 봐서 놓친 것.
 > 🟡 **2026-12-05: 대시보드 활성 1건이 '경과 2일'로 굳었다.** `#841 [TSonaX] 대표님 추가 지표 요구사항 분석`은 12-03 09:19 등록 이후 **`updated_at` 무변동**, due 12-03 → 경과 2일. `feat/minichart-tf-series-reconnect`(`c6041cd` 2026-10-14 12:47)와 master(`e42d7c9` 09-02)는 무변동이지만 **`howwow25/frontend` 가 12-04 신규 커밋으로 활동 재개**했다(위 정정 참조).
@@ -24,8 +30,8 @@ confidence: medium
 ## 개요
 - **목적:** 실시간 주식 데이터 수집 → 차트 분석 → 시각화
 - **기술 스택:** C# (.NET), 실시간 데이터 파이프라인
-- **개발 브랜치:** `feat/minichart-tf-series-reconnect` (https://github.com/eekek74/TSonaX/tree/feat/minichart-tf-series-reconnect)
-- **상태:** `[TSonaX] 1차 배포` 업무는 **2026-09-29 12:39 완료 처리 확인**(DB `status=완료`, `closed_at` 실측) → 배포 마일스톤 #2 종료
+- **개발 브랜치:** `feat/minichart-tf-series-reconnect` (https://github.com/eekek74/TSonaX/tree/feat/minichart-tf-series-reconnect) — **2026-12-08 실측: master 와 동일 tip `4a7f1a7`(12-07 17:11) = 브랜치 작업이 본선에 합류**
+- **상태:** `[TSonaX] 1차 배포` 업무는 **2026-09-29 12:39 완료 처리 확인**(DB `status=완료`, `closed_at` 실측) → 배포 마일스톤 #2 종료 · **12-07 master `4a7f1a7` 머지로 "코드 정지" 국면 종료**(대시보드 업무는 12-06 `#841` 완료 이후 0건)
 
 ## 주요 기능
 - **미니차트 TF 시리즈:** 타임프레임별 차트 데이터 재연결 처리
@@ -44,6 +50,10 @@ confidence: medium
 | ~~[TSonaX] 대표님 추가 지표 요구사항 분석 → 프로젝트 기간 측정~~ (#841) | 이향석 | (12-03) | **✅ 완료 (12-06 22:04)** | **+3일 지연 완료** |
 
 ## 연혁
+- **2026-12-08 (화, 12-07 활동 반영)** — 🟢 **96일 만의 master 이동 — "코드 정지" 판정 자체가 종료됐다.** `git ls-remote origin` + 전 ref 커밋 날짜 실측(12-05 재발방지 규칙 적용): master `4a7f1a7`(2026-12-07 17:11) · `feat/minichart-tf-series-reconnect` **동일 `4a7f1a7`** · `howwow25/frontend` `8820a90`(12-04 17:05, 무변동). 종전 기준선 master `e42d7c9`(09-02)에서 **56 커밋 · 350 파일 · +51,705/−883**. `c6041cd`(10-14, "54일 정지"로 기록되던 tip)는 **`4a7f1a7` 의 ancestor = 미니차트 브랜치 합류 확인**.
+  - 새 커밋 2건: `1cf1e8b`(12-03 13:30, 로그인+TLS·저장경로 검사·X-Ray 창 서버저장·앱 아이콘, 38 files +2,672/−211) · `4a7f1a7`(12-07 17:11, 방향성 변동 지표 4종·등락률 필터·"주식선물 있는 종목"·순간체결량 클릭·정지 보초, **117 files +13,068/−299**). 시험 **backend 2,233 · gateway 366 · supervisor 175 · frontend 445 · sharedlibrary 186 전건 통과**.
+  - ⚠️ **배포/잔여:** ① `STKLIST` **51→52B** 때문에 **backend → gateway 순서** 준수 ② `plan_dir_filters_z_er_rvol_cp` = 실시세 임계값 검증 + NXT 세션 정책 남음 ③ `plan_client_login` = 서버 저장 종단 확인 미실시 ④ `plan_red_screen10` = 계획안(31컬럼 중 26 이식 가능, 등락률 필터만 구현) ⑤ `howwow25/frontend` 는 **미머지 브랜치로 잔존**.
+  - 📌 **대시보드:** 활성 TSonaX 업무 **0건**(12-06 `#841` 완료 이후) · 프로젝트 `[TSonaX] 대표님 추가 지표 구현` **연결 업무 0건**(`project_id` 미지정 93/94) → **코드는 움직였고 보드는 비어 있는 분리 상태가 하루 더 지속**. → [[concepts/브랜업-업무-완료-판별|판별 §34]]
 - **2026-12-07 (월, 12-06 활동 반영)** — 🟢 **TSonaX 활성 업무 0건 → 그 0건이 '하드 삭제'가 아니라 '완료'로 만들어진 첫 회차.** `#841 [TSonaX] 대표님 추가 지표 요구사항 분석 → 프로젝트 기간 측정` **`closed_at=2026-12-06 22:04:59`**, due 12-03 → **+3일 지연 완료**, 리드타임 84.8시간, summary "추가 지표에 대한 기간 측정". 같은 세션(22:02)에서 **프로젝트 `[TSonaX] 대표님 추가 지표 구현`** 이 신설됐다(계획 · due 12-31 · 담당 미지정 · 연결 업무 0건) → **향후 TSonaX 진척이 '업무 레코드'가 아니라 '프로젝트'로 추적될 가능성**이 열렸다(→ [[projects/tsonax__대표님_추가_지표_구현]]).
   - **git은 무변동** — `git for-each-ref` 실측 12-07: `howwow25/frontend` **`8820a90`**(2026-12-04 17:05) · `feat/minichart-tf-series-reconnect` `c6041cd`(2026-10-14 12:47) · master `e42d7c9`(2026-09-02) → **활성 브랜치 신규 커밋 0건(3일째)**. 즉 **대시보드 활동 재개와 코드 커밋은 별개로 움직인다** — 12-06의 진전은 '요구사항 정리(기간 측정)' 단계였고, 코드 반영은 아직이다.
   - **남은 확인점:** ① 프로젝트에 업무를 연결할지(`project_id` 미지정 97/98) ② `8820a90`의 미결 3건(실서버 종단 확인 · MessagePack 3.1.4 High 3건 · 동시 배포) ③ `#858 [벤터인증]`과의 관계(같은 밤에 등록된 별건) → [[concepts/브랜업-업무-완료-판별|판별 §33]] · [[concepts/브랜업-대시보드-입력-품질|입력 품질 §28]]
