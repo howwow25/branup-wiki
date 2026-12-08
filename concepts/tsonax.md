@@ -1,7 +1,7 @@
 ---
 title: TSonaX — 실시간 차트 분석 시스템
 created: 2026-07-15
-updated: 2026-12-08
+updated: 2026-12-09
 type: concept
 tags: [tech, developer, project, system, code, automation]
 sources: [branup-dashboard]
@@ -11,6 +11,7 @@ confidence: medium
 # TSonaX
 
 > Ashton(이향석)이 개발 중인 실시간 주가 차트 분석 시스템. C#/.NET 기반.
+> 🔴 **2026-12-09: 신규 커밋 0(2일째) — 코드는 `4a7f1a7` 에서 멈춰 있고, 대시보드 관측도 끊겼다.** `git ls-remote origin` 실측: master **`4a7f1a7`**(12-07 17:11) · `feat/minichart-tf-series-reconnect` **동일 SHA** · `howwow25/frontend` **`8820a90`**(12-04 17:05, 미머지) — **세 ref 모두 무변동**. 12-07 머지 직후 남은 **잔여 2항**(실시세 임계값 검증 + NXT 세션 정책 9.5절)의 진척을 보여주는 커밋은 아직 없다. 대시보드는 **API 다운**(`:8800` 타임아웃 · 프록시 503)으로 **12-08 22:24 정적 베이크**까지만 확인되며, 프로젝트 `[TSonaX] 대표님 추가 지표 구현` 연결 업무는 **4일째 0건**이다.
 > 🟢 **2026-12-08: master가 96일 만에 움직였다 — `4a7f1a7`(2026-12-07 17:11).** `feat/minichart-tf-series-reconnect`와 master가 **동일 SHA**로 수렴했고, 10-14 이후 "54일 정지"로 기록돼 오던 tip `c6041cd` 가 **`4a7f1a7` 의 ancestor 로 확인**됐다 = **미니차트 TF 시리즈 브랜치가 본선에 합류**했다. 09-02 `e42d7c9` 대비 **56 커밋 · 350 파일 · +51,705/−883**(12-04 이후 신규는 2건):
 > - **`1cf1e8b`(12-03 13:30)** `feat(front,gateway,backend): 클라이언트 로그인 + TLS · 저장 경로 검사 · 서버 저장에 체결금액대별/X-Ray 창 포함 · 앱 아이콘` — 38 files · +2,672/−211, 시험 **sharedlibrary 183 · frontend 425 · backend 1,835**(12-04 브랜치 `8820a90` 작업이 본선 커밋으로 정리된 것).
 > - **`4a7f1a7`(12-07 17:11)** `feat(backend,gateway,front,supervisor): 방향성 변동 지표·필터 · 등락률 필터 · 시장종목 "주식선물 있는 종목" · 순간체결량 종목 클릭 · 정지 보초/할당 계측` — **117 files · +13,068/−299**, 시험 **backend 2,233 · gateway 366 · supervisor 175 · frontend 445 · sharedlibrary 186 전건 통과**. 내용: ① 방향성 변동 지표 4종(`DirZ`·`DirER`·`DirRVol`·`DirCP`) + 편집기 "방향성" 필터 그룹 4종(분봉·틱에서만 날짜 경계, 분봉 주기 2 이상은 값 없음) ② 등락률 필터(`ChangeRate` — 가격은 기본데이터 지표 경로에서 읽어 "전일 대비" 오판 수정) ③ 시장종목 다섯째 옵션 **"주식선물 있는 종목"**(게이트웨이가 부팅 때 t2522 수신 → `STKLIST` 레코드 **51→52B**) ④ 순간체결량 창 포착빈도 리스트 클릭 반응·그린 순서 유지 ⑤ 정지 보초(`BeatBoard`·`SentinelPolicy`·`StallSentinel`)·할당 계측(`AllocCoverage`).

@@ -106,4 +106,4 @@
 
 ---
 
-*자동 생성: 2026-12-08 | 총 134페이지 (README.md·SCHEMA.md·log.md 제외)*
+*자동 생성: 2026-12-09 | 총 134페이지 (README.md·SCHEMA.md·log.md 제외)*
