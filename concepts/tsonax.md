@@ -1,7 +1,7 @@
 ---
 title: TSonaX — 실시간 차트 분석 시스템
 created: 2026-07-15
-updated: 2026-12-09
+updated: 2026-12-10
 type: concept
 tags: [tech, developer, project, system, code, automation]
 sources: [branup-dashboard]
@@ -11,6 +11,7 @@ confidence: medium
 # TSonaX
 
 > Ashton(이향석)이 개발 중인 실시간 주가 차트 분석 시스템. C#/.NET 기반.
+> 🟡 **2026-12-10: 신규 커밋 0(3일째) — 코드도 보드도 이 라인은 정지 상태다.** `git ls-remote origin` 실측: master **`4a7f1a7`**(12-07 17:11) · `feat/minichart-tf-series-reconnect` **동일 SHA** · `howwow25/frontend` **`8820a90`**(12-04 17:05) — **7 ref 전건 무변동**. 12-07 머지 후 잔여 2항(실시세 임계값 검증 · NXT 세션 정책 9.5절)의 진척 커밋은 **3일째 없다**. 대시보드는 **API 복구**(활성 95 · 완료 605)됐으나 `[TSonaX]`·`[Toffer]` 항목은 **활성 0건 · 신규 0건**, 프로젝트 `[TSonaX] 대표님 추가 지표 구현` 연결 업무 **5일째 0건**(`project_id` 미지정 94/95).
 > 🔴 **2026-12-09: 신규 커밋 0(2일째) — 코드는 `4a7f1a7` 에서 멈춰 있고, 대시보드 관측도 끊겼다.** `git ls-remote origin` 실측: master **`4a7f1a7`**(12-07 17:11) · `feat/minichart-tf-series-reconnect` **동일 SHA** · `howwow25/frontend` **`8820a90`**(12-04 17:05, 미머지) — **세 ref 모두 무변동**. 12-07 머지 직후 남은 **잔여 2항**(실시세 임계값 검증 + NXT 세션 정책 9.5절)의 진척을 보여주는 커밋은 아직 없다. 대시보드는 **API 다운**(`:8800` 타임아웃 · 프록시 503)으로 **12-08 22:24 정적 베이크**까지만 확인되며, 프로젝트 `[TSonaX] 대표님 추가 지표 구현` 연결 업무는 **4일째 0건**이다.
 > 🟢 **2026-12-08: master가 96일 만에 움직였다 — `4a7f1a7`(2026-12-07 17:11).** `feat/minichart-tf-series-reconnect`와 master가 **동일 SHA**로 수렴했고, 10-14 이후 "54일 정지"로 기록돼 오던 tip `c6041cd` 가 **`4a7f1a7` 의 ancestor 로 확인**됐다 = **미니차트 TF 시리즈 브랜치가 본선에 합류**했다. 09-02 `e42d7c9` 대비 **56 커밋 · 350 파일 · +51,705/−883**(12-04 이후 신규는 2건):
 > - **`1cf1e8b`(12-03 13:30)** `feat(front,gateway,backend): 클라이언트 로그인 + TLS · 저장 경로 검사 · 서버 저장에 체결금액대별/X-Ray 창 포함 · 앱 아이콘` — 38 files · +2,672/−211, 시험 **sharedlibrary 183 · frontend 425 · backend 1,835**(12-04 브랜치 `8820a90` 작업이 본선 커밋으로 정리된 것).
@@ -51,6 +52,8 @@ confidence: medium
 | ~~[TSonaX] 대표님 추가 지표 요구사항 분석 → 프로젝트 기간 측정~~ (#841) | 이향석 | (12-03) | **✅ 완료 (12-06 22:04)** | **+3일 지연 완료** |
 
 ## 연혁
+- **2026-12-10 (수, 12-09 활동 반영)** — 🟡 **신규 커밋 0건(3일째) · 대시보드 TSonaX 0건(5일째).** `git ls-remote origin` 실측: master `4a7f1a7`(12-07 17:11) · `feat/minichart-tf-series-reconnect` 동일 SHA · `howwow25/frontend` `8820a90`(12-04 17:05) · PR refs 3건 — **7 ref 전건 무변동**. 12-09 전사는 **완료 8 · 실등록 10 · 삭제 0**(경과 41→45)이었으나 그 10건에 **`[TSonaX]`·`[Toffer]` 항목 0건**이다. 프로젝트 `[TSonaX] 대표님 추가 지표 구현`은 **계획 · 담당 미지정 · 연결 업무 0건** 유지(`project_id` 미지정 94/95). → [[concepts/브랜업-업무-완료-판별|판별 §36]]
+- **2026-12-09 (화, 12-08 활동 반영)** — 🔴 **신규 커밋 0(2일째) · API 다운으로 관측 중단.** `git ls-remote origin` 실측 세 ref 전건 무변동(master `4a7f1a7` 12-07 17:11). 12-08 전사는 완료 6 · 연장 3 · 삭제 2 · 실등록 8이었고 TSonaX 0건. 대시보드는 `:8800` 타임아웃 + 프록시 503으로 **12-08 22:24 정적 베이크**까지만 확인(활성 93). → [[concepts/브랜업-업무-완료-판별|판별 §35]]
 - **2026-12-08 (화, 12-07 활동 반영)** — 🟢 **96일 만의 master 이동 — "코드 정지" 판정 자체가 종료됐다.** `git ls-remote origin` + 전 ref 커밋 날짜 실측(12-05 재발방지 규칙 적용): master `4a7f1a7`(2026-12-07 17:11) · `feat/minichart-tf-series-reconnect` **동일 `4a7f1a7`** · `howwow25/frontend` `8820a90`(12-04 17:05, 무변동). 종전 기준선 master `e42d7c9`(09-02)에서 **56 커밋 · 350 파일 · +51,705/−883**. `c6041cd`(10-14, "54일 정지"로 기록되던 tip)는 **`4a7f1a7` 의 ancestor = 미니차트 브랜치 합류 확인**.
   - 새 커밋 2건: `1cf1e8b`(12-03 13:30, 로그인+TLS·저장경로 검사·X-Ray 창 서버저장·앱 아이콘, 38 files +2,672/−211) · `4a7f1a7`(12-07 17:11, 방향성 변동 지표 4종·등락률 필터·"주식선물 있는 종목"·순간체결량 클릭·정지 보초, **117 files +13,068/−299**). 시험 **backend 2,233 · gateway 366 · supervisor 175 · frontend 445 · sharedlibrary 186 전건 통과**.
   - ⚠️ **배포/잔여:** ① `STKLIST` **51→52B** 때문에 **backend → gateway 순서** 준수 ② `plan_dir_filters_z_er_rvol_cp` = 실시세 임계값 검증 + NXT 세션 정책 남음 ③ `plan_client_login` = 서버 저장 종단 확인 미실시 ④ `plan_red_screen10` = 계획안(31컬럼 중 26 이식 가능, 등락률 필터만 구현) ⑤ `howwow25/frontend` 는 **미머지 브랜치로 잔존**.
