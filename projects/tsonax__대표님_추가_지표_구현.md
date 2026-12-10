@@ -1,7 +1,7 @@
 ---
 title: [TSonaX] 대표님 추가 지표 구현
 created: 2026-12-06
-updated: 2026-12-10
+updated: 2026-12-11
 type: project
 tags: [project, 계획]
 sources: [branup-dashboard]
@@ -26,6 +26,12 @@ confidence: high
 
 
 ## 📋 최근 활동
+
+### 2026-12-11 (12-10 활동 반영)
+- 🟠 **신규 커밋 0(4일째)** — `git ls-remote origin` 실측: master `4a7f1a7`(12-07 17:11) · `feat/minichart-tf-series-reconnect` 동일 SHA · `howwow25/frontend` `8820a90`(12-04 17:05) · PR refs 3건 **전건 무변동**. 잔여 2항(실시세 임계값 검증 `plan_dir_filters_z_er_rvol_cp` · NXT 세션 정책 9.5절)의 진척 커밋 없음.
+- 📌 **연결 업무 0건 6일째** — 대시보드는 **정상**(활성 94 · 완료 610)인데 이 프로젝트 연결 업무는 **0건**이고, 12-10 실등록 7건에도 `[TSonaX]`·`[Toffer]` 항목이 없다. `project_id` 미지정 **93/94(99%)**. 누적 `[TSonaX]` 완료 이력은 9건(최근 **8-30**)에서 멈춰 있다.
+- 🔎 **12-10 보드는 '정리일'이었다(완료 5 · 삭제 3 · 연장 3 · 실등록 7)** — 즉 이 프로젝트가 비어 있는 이유는 **업무가 없어서가 아니라, 코드 작업이 프로젝트 레코드로 흡수되지 않기 때문**이다. 6일째 동일 구조(→ [[concepts/tsonax|TSonaX 연혁 12-11]] · [[concepts/브랜업-업무-완료-판별|판별 §37]]).
+- 관련 위키: [[concepts/tsonax|TSonaX]] · [[concepts/브랜업-업무-완료-판별|완료·삭제 판별 §37]] · [[concepts/브랜업-대시보드-입력-품질|입력 품질 §32]]
 
 ### 2026-12-10 (12-09 활동 반영)
 - 🟡 **신규 커밋 0(3일째)** — `git ls-remote origin` 실측: master `4a7f1a7`(12-07 17:11) · `feat/minichart-tf-series-reconnect` 동일 SHA · `howwow25/frontend` `8820a90`(12-04 17:05) · PR refs 3건 **전건 무변동**. 잔여 2항(실시세 임계값 검증 · NXT 세션 정책 9.5절)의 진척 커밋 없음.
@@ -62,4 +68,4 @@ confidence: high
 *(등록된 업무 없음)*
 
 ---
-*마지막 동기화: 2026-12-10 | Source: [[concepts/브랜업-대시보드-현황]]*
+*마지막 동기화: 2026-12-11 | Source: [[concepts/브랜업-대시보드-현황]]*

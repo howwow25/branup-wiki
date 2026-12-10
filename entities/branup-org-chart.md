@@ -1,10 +1,10 @@
 ---
 title: 브랜업 조직도 (Branup Org Chart)
 created: 2026-07-15
-updated: 2026-10-13
+updated: 2026-12-11
 type: entity
 tags: [team, role, org, people]
-sources: [raw/articles/branup-ir-deck-20261012.md]
+sources: [raw/articles/branup-ir-deck-20261012.md, channels/branup-design-backup]
 confidence: medium
 ---
 
@@ -45,7 +45,20 @@ confidence: medium
 - **담당:** 미국/캐나다 패키지 디자인, 인쇄·후가공 관리
 
 ### 재무/관리
-- PL보험 관리, 정부지원사업 신청, 재무 관리
+- PL보험 관리, 정부지원사업 신청, 재무 관리 · **정서현 실장**(재무실, 아래 연락처)
+
+## 구성원 연락처 (2026-12-10 Slack `design-backup` 실측)
+
+> 명함 발주용으로 디자인 채널에 전달된 인적사항 3건. 원문: `design-backup` 2026-12-10 15:31(노수민). 직책·부서는 발신자 기재 그대로이며, **조직도 상 부서 표기와 완전히 일치하지 않는 항목이 있다**(예: 구매팀·상품개발팀은 위 표에 별도 부서로 없음) — 확인 필요.
+
+| 이름 | 부서 / 직책 | 이메일 | 휴대폰 |
+|---|---|---|---|
+| **홍준우** | 구매팀 / 이사 | jwhong@branup.co.kr | 010-5790-9632 |
+| **정지수** | 상품개발팀 / 매니저 | jsjung@branup.co.kr | 010-7640-3377 |
+| **정서현** | 재무실 / 실장 | rachel.j@branup.co.kr | 010-4965-2787 |
+
+- 관련 업무: `#44 nfc 명함 업체 컨택 후 발주`(노수민, 2026-06-27 마감 → **167일 경과**) — 명함 라인이 재개되면 이 3인이 대상이다. Source channels: [[channels/branup-design-backup]]
+- 발주·인쇄 실무는 [[concepts/브랜업-업무-완료-판별|완료·삭제 판별 §37]] 참조(12-10 시점 대시보드 신규 업무 0건).
 
 ## 주요 협력사
 
