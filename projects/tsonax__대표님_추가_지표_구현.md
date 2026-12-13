@@ -1,7 +1,7 @@
 ---
 title: [TSonaX] 대표님 추가 지표 구현
 created: 2026-12-06
-updated: 2026-12-13
+updated: 2026-12-14
 type: project
 tags: [project, 계획]
 sources: [branup-dashboard]
@@ -26,6 +26,12 @@ confidence: high
 
 
 ## 📋 최근 활동
+
+### 2026-12-14 (12-13 활동 반영)
+- 🟠 **프로젝트 연결 업무 9일째 0건** — 대시보드 활성 96건 중 `[TSonaX]`·`[Toffer]` 항목 **0건**(누적 완료 9건, 최근 8-30). 12-13 신설 업무 0건이므로 **연결 후보가 생기지도 않았다**.
+- 🟠 **git 신규 커밋 0건(7일째)** — `git ls-remote origin` 실측 7 ref 전건 무변동: HEAD·master·`feat/minichart-tf-series-reconnect` **`4a7f1a7`**(12-07 17:11) · `howwow25/frontend` **`8820a90`**(12-04 17:05) · PR refs 3건. 잔여 2항(실시세 임계값 검증 · NXT 세션 정책 9.5절) 진척 0.
+- 📌 **12-13 전사 '정리 세션'에도 TSonaX 없음** — 이향석이 20:45~20:47 3건(`#858`·`#876`·`#878`)을 만졌으나 TSonaX 계열 0건. 주말 이틀 정지는 **코드 라인과 무관한 전사 정지**로 설명된다.
+- 🔗 [[concepts/tsonax|TSonaX]] · [[concepts/브랜업-업무-완료-판별|완료·삭제 판별 §40]]
 
 ### 2026-12-13 (12-12 활동 반영)
 - 🟠 **신규 커밋 0(6일째)** — `git ls-remote` 실측: HEAD·master·`feat/minichart-tf-series-reconnect` 전부 **`4a7f1a7`**(12-07 17:11) · `howwow25/frontend` `8820a90`(12-04 17:05) · PR refs 3건 — **7 ref 전건 무변동**. 잔여 2항(실시세 임계값 검증 `plan_dir_filters_z_er_rvol_cp` · NXT 세션 정책 9.5절)의 진척 커밋 없음.
@@ -80,4 +86,4 @@ confidence: high
 *(등록된 업무 없음)*
 
 ---
-*마지막 동기화: 2026-12-13 | Source: [[concepts/브랜업-대시보드-현황]]*
+*마지막 동기화: 2026-12-14 | Source: [[concepts/브랜업-대시보드-현황]]*
