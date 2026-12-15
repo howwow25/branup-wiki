@@ -1,7 +1,7 @@
 ---
 title: [TSonaX] 대표님 추가 지표 구현
 created: 2026-12-06
-updated: 2026-12-15
+updated: 2026-12-16
 type: project
 tags: [project, 계획]
 sources: [branup-dashboard]
@@ -26,6 +26,12 @@ confidence: high
 
 
 ## 📋 최근 활동
+
+### 2026-12-16 (12-15 활동 반영)
+- 🔴 **git 신규 커밋 0건(9일째)** — `git ls-remote origin` 7 ref 전건 무변동: HEAD·master·`feat/minichart-tf-series-reconnect` **`4a7f1a7`**(12-07 17:11) · `howwow25/frontend` `8820a90`(12-04) · PR 3건. 잔여 2항(실시세 임계값 검증 · NXT 세션 정책 9.5절) 진척 0.
+- 🔴 **개장일 이틀(12-14·12-15) 연속 커밋 0** — 12-15 전사는 완료 3·실등록 4·연장 9로 움직였으나 `[TSonaX]`·`[Toffer]` 업무 **0건**이다.
+- 📌 **프로젝트 연결 업무 11일째 0건** — 활성 101건 중 `[TSonaX]`·`[Toffer]` 0건(누적 완료 9건, 최근 8-30). '계획' 상태·담당 미지정 유지.
+- 🔗 [[concepts/tsonax|TSonaX]] · [[concepts/브랜업-업무-완료-판별|완료·삭제 판별 §42]]
 
 ### 2026-12-15 (12-14 활동 반영)
 - 🔴 **git 신규 커밋 0건(8일째)** — `git ls-remote origin` 7 ref 전건 무변동: HEAD·master·`feat/minichart-tf-series-reconnect` **`4a7f1a7`**(12-07 17:11) · `howwow25/frontend` `8820a90`(12-04) · PR 3건. 잔여 2항(실시세 임계값 검증 · NXT 세션 정책 9.5절) 진척 0.
@@ -92,4 +98,4 @@ confidence: high
 *(등록된 업무 없음)*
 
 ---
-*마지막 동기화: 2026-12-15 | Source: [[concepts/브랜업-대시보드-현황]]*
+*마지막 동기화: 2026-12-16 | Source: [[concepts/브랜업-대시보드-현황]]*

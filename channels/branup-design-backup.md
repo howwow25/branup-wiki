@@ -2,7 +2,7 @@
 title: "design-backup (구 branup-design-backup)"
 type: channel
 created: 2026-07-21
-updated: 2026-12-15
+updated: 2026-12-16
 tags: [channel, department, design, packaging]
 slack_channel_id: C0BFY92PQUF
 status: active
@@ -28,6 +28,18 @@ related_concepts: [concepts/에나지크-글로벌-물류-패키징-전략, conc
 | **참여 인물** | 디자인팀, Ashton |
 
 ## 최근 활동 요약
+
+### 2026-12-16 — **5일 만의 사람 메시지 + 25일 만의 파일: `00.덧방스티커-품목.ai`** — KANGEN BEAUTÉ 샘플 스티커 2종, 신제품명 등장 (메시지 1건 · 파일 1건 · Canvas 갱신 1)
+
+- **12-15 17:52 KST 노수민(SueminNoh, `U0BFDSSR9PZ`)** — 메시지 텍스트 없이 **파일 1건**: `00.덧방스티커-품목.ai` · **2,388,604 bytes** · `application/illustrator` · 파일 ID `F0CSHPQKS11` · 스레드 답글 0. **12-10 15:31(명함 정보) 이후 5일 만의 사람 메시지**이며, **11-20 `image.png`(전개도) 이후 25일 만의 파일**이다.
+- 🟦 **Canvas 갱신 1건 — 12-15 14:53** — 12-14 14:19 `tabbed_canvas_updated` 이벤트가 **12-15 14:53에 편집(edit)** 된 것으로 기록됐다(`canvas_update_user_ids=[U0BFDSSR9PZ]` = **노수민**, 섹션 6개, 캔버스 ID `F0C9T2LAVUL`). 누적 Canvas 이벤트 **23건(신규 0)**.
+- 📄 **판독(파일이 PDF 1.6 호환 · 1페이지 · Illustrator 30.8 · 12-15 17:41:58 저장):** 텍스트 레이어 148자 = `HIGH PERFECTION` / `SILKY GLOSS` / `PERFECT TREATMENT` / `SAMPLE` / `01` · `… PERFECT ESSENCE … 02` · `ENAGIC SAMPLE ONLY. NOT FOR SALE.`
+  - 렌더 구성: **① 세로 라벨 스트립 2종**(베이지 밴드 + 딥 퍼플 바디, 금색 Enagic `E` 엠블럼 → `KANGEN BEAUTÉ` → 금색 `SAMPLE` 태그 → `HIGH PERFECTION / SILKY GLOSS` → 제품명 → `01`/`02`) **② 딥 퍼플 단색 블록** **③ Enagic `E` 모노그램 라인아트 패턴 스트립** **④ 원형 씰 `ENAGIC / SAMPLE ONLY. / NOT FOR SALE.`**
+  - 🔑 **의미:** `SAMPLE 01/02` + `NOT FOR SALE` = **정품 판매용이 아닌 샘플 유닛 전용 스티커**(SKU 라벨 2종 + 샘플 씰). 국가 표기가 없어 **국가별 오버레이(덧방)가 아니라 샘플용 덧붙임 스티커**로 읽힌다(`confidence: medium`).
+- 🆕 **제품명 2종 위키 최초 등장** — **`PERFECT TREATMENT`(01)** · **`PERFECT ESSENCE`(02)**, 라인명 추정 **`HIGH PERFECTION SILKY GLOSS`**. 기존 3-Step **`TIMELESS RADIANCE`** 라인(First Light Essence · Vital Rich Cream · Crystal Ampoule Cream)과 **명명 체계가 다르다**. 치수·수량·용량 표기 없음 → **발주서가 아니라 디자인 원본(품목 시트)**.
+- ⚠️ **대시보드 대응 업무 0건** — '덧방 스티커' 계열 활성 업무는 `#822`·`#847`·`#881` 전건 완료(12-06·12-09)이고, 12-15 등록 4건(`#917`·`#918`·`#919`·`#920`)에도 대응 항목이 없다. **산출물이 업무 레코드 없이 채널에 먼저 올라왔다**(→ [[concepts/브랜업-대시보드-입력-품질|입력 품질 §37]]).
+- 📌 같은 날 **13:13 `#917 미국 50ml 샘플용 2박스 입고 확인 및 배송 요청`**(강경철, due 12-17)이 등록됐고 **16:34 `#918 라비오 샘플 요청 취합·발송`이 완료**됐다 — '50ml 샘플' 라인과의 연관 가능성은 있으나 파일에 국가·용량 표기가 없어 **단정 보류**.
+- 🔗 상세 판독: [[raw/articles/slack-design-backup-20261215-deotbang-sticker-items|`00.덧방스티커-품목.ai` 판독 노트 (2026-12-15)]] · [[concepts/브랜업-업무-완료-판별|완료·삭제 판별 §42]] · [[concepts/tsonax|TSonaX]] · [[entities/branup-org-chart|브랜업 조직도]]
 
 ### 2026-12-15 — **사람 메시지 5일째 0건 — Canvas 갱신만 1건(14:19)** (메시지 0건 · 파일 0건 · Canvas +1)
 
@@ -362,6 +374,7 @@ related_concepts: [concepts/에나지크-글로벌-물류-패키징-전략, conc
 
 ## 관련 위키 페이지
 
+- [[raw/articles/slack-design-backup-20261215-deotbang-sticker-items|`00.덧방스티커-품목.ai` 판독 노트 (2026-12-15)]] — KANGEN BEAUTÉ 샘플 스티커 2종(`PERFECT TREATMENT` 01 · `PERFECT ESSENCE` 02) + `ENAGIC SAMPLE ONLY. NOT FOR SALE.` 원형 씰 · 신제품명 `HIGH PERFECTION SILKY GLOSS`
 - [[raw/articles/slack-design-backup-20261117-settebox-identity|`1117-OO.jpg` 판독 노트 (2026-11-17)]] — 캐나다/미국 세트 표시사항 회신 전문 + 3-Step 세트 렌더(용량·세트명 부재)
 - [[raw/articles/slack-design-backup-20261116-renewal-bottle|`00.리뉴얼 용기-누끼.jpg` 판독 노트 (2026-11-16)]] — 3-Step STEP I 리뉴얼 용기 렌더(3901×5116·300dpi), Enagic `E` 엠블럼 + 딥 퍼플/구리 캡
 - [[raw/articles/slack-design-backup-20261111-insert-design|삽지 디자인 지시 전문 (2026-11-11)]] — 50ml 수정 2건 · 15ml A6 양면·벨벳코팅(?)
