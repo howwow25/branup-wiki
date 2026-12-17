@@ -1,7 +1,7 @@
 ---
 title: TSonaX — 실시간 차트 분석 시스템
 created: 2026-07-15
-updated: 2026-12-17
+updated: 2026-12-18
 type: concept
 tags: [tech, developer, project, system, code, automation]
 sources: [branup-dashboard]
@@ -11,6 +11,7 @@ confidence: medium
 # TSonaX
 
 > Ashton(이향석)이 개발 중인 실시간 주가 차트 분석 시스템. C#/.NET 기반.
+> 🔴 **2026-12-18: 신규 커밋 0(11일째) — 커밋 없이 11일째.** `git ls-remote git@github.com:eekek74/TSonaX.git` 실측: HEAD·master·`feat/minichart-tf-series-reconnect` **전부 `4a7f1a7`**(12-07 17:11) · `howwow25/frontend` **`8820a90`**(12-04 17:05) · PR refs 3건 — **7 ref 전건 무변동**. **12-17 대시보드는 API 미관측**(8800 타임아웃·포털 401)이라 업무 축 변동은 확인 불가. 프로젝트 `[TSonaX] 대표님 추가 지표 구현` 연결 업무는 **13일째 0건**(12-17 스냅샷 기준). 잔여 2항(실시세 임계값 검증 · NXT 세션 정책 9.5절) 진척 0.
 > 🔴 **2026-12-17: 신규 커밋 0(10일째) — 개장일 3일(12-14·12-15·12-16) 연속 커밋 없음.** `git ls-remote git@github.com:eekek74/TSonaX.git` 실측: HEAD·master·`feat/minichart-tf-series-reconnect` **전부 `4a7f1a7`**(12-07 17:11) · `howwow25/frontend` **`8820a90`**(12-04 17:05) · PR refs 3건 — **7 ref 전건 무변동**. 12-16(수) 대시보드는 **완료 9 · 실등록 10 · 연장 1 · 삭제 1, 경과 44→45**로 움직였으나 `[TSonaX]`·`[Toffer]` 항목은 **0건**이고, 프로젝트 `[TSonaX] 대표님 추가 지표 구현` 연결 업무는 **12일째 0건**. 잔여 2항(실시세 임계값 검증 · NXT 세션 정책 9.5절) 진척 0.
 > 🔴 **2026-12-16: 신규 커밋 0(9일째) — 개장일 이틀(12-14·12-15)에도 커밋이 없다.** `git ls-remote git@github.com:eekek74/TSonaX.git` 실측: HEAD·master·`feat/minichart-tf-series-reconnect` **전부 `4a7f1a7`**(12-07 17:11) · `howwow25/frontend` **`8820a90`**(12-04 17:05) · PR refs 3건 — **7 ref 전건 무변동**. 12-15(화) 대시보드는 **완료 3(16:34 강경철 일괄) · 실등록 4 · 연장 9 · 삭제 0, 경과 45→44**로 움직였으나 `[TSonaX]`·`[Toffer]` 항목은 **0건**이고, 프로젝트 `[TSonaX] 대표님 추가 지표 구현` 연결 업무는 **11일째 0건**(`project_id` 미지정 **100/101**). 잔여 2항(실시세 임계값 검증 · NXT 세션 정책 9.5절) 진척 0.
 > 🔴 **2026-12-15: 신규 커밋 0(8일째) — 개장일(12-14)에도 커밋이 없었고, 정지는 더 이상 '주말'로 설명되지 않는다.** `git ls-remote git@github.com:eekek74/TSonaX.git` 실측: HEAD·master·`feat/minichart-tf-series-reconnect` **전부 `4a7f1a7`**(12-07 17:11) · `howwow25/frontend` **`8820a90`**(12-04 17:05) · PR refs 3건 — **7 ref 전건 무변동**. 12-14(월)은 대시보드가 **등록 8 · 완료 5 · 경과 43→45**로 다시 움직인 영업일이었지만 `[TSonaX]`·`[Toffer]` 항목은 **0건**이다. 잔여 2항(실시세 임계값 검증 · NXT 세션 정책 9.5절) 진척 0, 프로젝트 `[TSonaX] 대표님 추가 지표 구현` 연결 업무 **10일째 0건**(`project_id` 미지정 **99/100**).
@@ -57,6 +58,9 @@ confidence: medium
 | ~~[TSonaX] 대표님 추가 지표 요구사항 분석 → 프로젝트 기간 측정~~ (#841) | 이향석 | (12-03) | **✅ 완료 (12-06 22:04)** | **+3일 지연 완료** |
 
 ## 연혁
+- **2026-12-18 (금, 12-17 활동 반영)** — 🔴 **신규 커밋 0건(11일째) · 대시보드 연결 업무 0건(13일째, 12-17 스냅샷 기준).** `git ls-remote git@github.com:eekek74/TSonaX.git` 실측: HEAD·master·`feat/minichart-tf-series-reconnect` 전부 **`4a7f1a7`**(12-07 17:11) · `howwow25/frontend` **`8820a90`**(12-04 17:05) · PR refs 3건 — **7 ref 전건 무변동**.
+  - 📌 **12-17(목) 대시보드 API 미관측** — `toffer.co.kr:8800` TCP 타임아웃 · `/branup/branup-watcher/api/*` 401 · 정적 `TASKS_DATA` 폴백 소멸(→ [[concepts/브랜업-업무-완료-판별|판별 §44]]). `[TSonaX]` 항목 변동 여부는 **복구 후 확인 필요**.
+  - 📌 **12-17 Slack은 55일 만에 `#뷰티-프로젝트`에 줄리어스 미팅 회의록(8p)이 올라왔지만**, 신제품 로드맵·인증·박스 검수 라인이며 TSonaX와는 무관하다(→ [[concepts/줄리어스-대표-미팅-20261217|줄리어스 대표 미팅 (2026-12-17)]]).
 - **2026-12-17 (목, 12-16 활동 반영)** — 🔴 **신규 커밋 0건(10일째) · 대시보드 연결 업무 0건(12일째).** `git ls-remote git@github.com:eekek74/TSonaX.git` 실측: HEAD·master·`feat/minichart-tf-series-reconnect` 전부 **`4a7f1a7`**(12-07 17:11) · `howwow25/frontend` **`8820a90`**(12-04 17:05) · PR refs 3건 — **7 ref 전건 무변동**.
   - 📌 **12-16(수) 전사는 '계약 검토일'(완료 9 · 실등록 10 · 연장 1 · 삭제 1, 경과 44→45)이었으나 `[TSonaX]`·`[Toffer]` 항목은 0건** — 신규 10건은 아이젤 위수탁계약 검토(`#921`)·출고 물량(`#923`·`#928`)·정육공방 원가(`#925`·`#926`)·증빙/광고소재(`#922`·`#929`) 라인이다(→ [[concepts/브랜업-업무-완료-판별|판별 §43]]).
   - 📌 **보드 공백 12일째**: 프로젝트 `[TSonaX] 대표님 추가 지표 구현`(12-06 개설, 계획)은 **연결 업무 0건**, `project_id` 미지정 **101/102**. 누적 `[TSonaX]` 완료 이력은 9건(최근 8-30) 그대로다.

@@ -1,10 +1,10 @@
 ---
 title: Enagic USA — 미국 에나지크
 created: 2026-07-15
-updated: 2026-10-23
+updated: 2026-12-18
 type: entity
 tags: [partner, export, usa, eu, market, contract]
-sources: [raw/articles/slack_branup-design-backup_1784405039_★KANGEN_BEAUTÉ_—_Catalog_Copy_(English_&_French).docx, raw/articles/kangen-beaute-catalog-c-202607.md, raw/articles/260722-enagic-catalog-copy-review.md, raw/articles/branup-packaging-spec-usa-canada-20260728.md, raw/transcripts/줄리어스-9월27일-글로벌물류전략-안건-20260927.md, channels/뷰티-프로젝트.md, raw/assets/kangen-beaute-sabari-box-final-approval-20260929.png, raw/articles/enagic-market-expansion-plan-20261001.md, raw/articles/branup-enagic-print-copy-change-20261015.md, raw/articles/branup-hongkong-sticker-copy-20261021.md, raw/articles/branup-upc-barcodes-usa-canada-20261021.md, raw/articles/branup-kangenbeaute-asean-regulatory-request-20261023.md]
+sources: [raw/articles/slack_branup-design-backup_1784405039_★KANGEN_BEAUTÉ_—_Catalog_Copy_(English_&_French).docx, raw/articles/kangen-beaute-catalog-c-202607.md, raw/articles/260722-enagic-catalog-copy-review.md, raw/articles/branup-packaging-spec-usa-canada-20260728.md, raw/transcripts/줄리어스-9월27일-글로벌물류전략-안건-20260927.md, channels/뷰티-프로젝트.md, raw/assets/kangen-beaute-sabari-box-final-approval-20260929.png, raw/articles/enagic-market-expansion-plan-20261001.md, raw/articles/branup-enagic-print-copy-change-20261015.md, raw/articles/branup-hongkong-sticker-copy-20261021.md, raw/articles/branup-upc-barcodes-usa-canada-20261021.md, raw/articles/branup-kangenbeaute-asean-regulatory-request-20261023.md, raw/articles/slack-beauty-project-20261217-julius-meeting.md]
 confidence: medium
 ---
 
@@ -243,6 +243,16 @@ confidence: medium
 - **기밀 처리:** 정량 처방 등은 **NDA 체결 후 현지 책임업체·평가자에게 직접 제공** 가능. 홍콩 우선 + 후속 시장 공통 기술자료 병행 확보 요청.
 - **의미:** 에나지크 측 요구가 **물량·라벨(10-21 홍콩) → 서류(10-23)** 로 확장됐다. EYESEL의 정량 처방·GMP·COA 제공 범위가 5개국 전체의 크리티컬 패스.
 - 상세: [[concepts/칸겐보떼-아세안-규제-신고-자료|칸겐 보떼 아세안 5개국 규제 신고자료 요청]] · [[concepts/에나지크-글로벌-물류-패키징-전략|에나지크 글로벌 물류·패키징 전략]] · 원문 [[raw/articles/branup-kangenbeaute-asean-regulatory-request-20261023|판독 노트]]
+
+### 신제품 로드맵·수출용 박스 검수·인증 분담 (2026-12-17)
+- 줄리어스 대표 미팅 회의록(8p, `261217_Julius x BranUp 회의록.pdf`)이 강경철에 의해 `#뷰티-프로젝트`에 공유됐다(17:44, **55일 만의 채널 활동**). 상세: [[concepts/줄리어스-대표-미팅-20261217|줄리어스 대표 미팅 (2026-12-17)]] · 원문 [[raw/articles/slack-beauty-project-20261217-julius-meeting|판독 노트]]
+- **로드맵** — 브랜업이 **12월 말까지** 샘플→양산→납품→출시 3년 로드맵 제출(행사 1개월 전 미국 도착 기준 역산). 출시 순서는 브랜업 결정, **선블록·디바이스는 마지막**, 연 3종 안팎·샘플 3종 묶음.
+- **15 mL 트래블 세트 공급가 40달러** 타겟(15 mL 3종 + 파우치 1). **12-22 출국 물량 15 mL 40 · 50 mL 20**.
+- **50 mL 세트박스 눌림 10,000개 중 약 1,000개(10%)** → **12-18(금) 수축필름 실물 판정**, 그 전까지 포장 보류·자동화 공정 원인 조사.
+- **인증** — 국내 대행사 **CDRI** 다국가 대행안, **태국 IDG NDA 1개월+ 미서명**(물량 1,800개 → 등록·공급 보류 가능). 홍콩은 별도 등록 없이 출고 가능.
+- **신제품 축** — 우콘(Ukon) 클렌저(맑고 묽은 젤) · **오키나와 강황** 신규 처방(EU·UK·AU 선등록) · 칸겐수 머신·필터(에나지크 구매) · **페이스 마스크 디바이스**(판매 1,000달러·원가 170~180달러 가정).
+- **시장** — EU·호주·브라질(+영국) 우선, 호주 연 20,000개·브라질 남미 50%, EU 인증비 500만 원+. 인스타그램 보라색은 **출시 예고만**, 향 후보 6종, 지원 비용표 → 단가 인상 근거.
+^[channels/뷰티-프로젝트.md]
 
 ## 관련 문서
 - [[aizel-contract|아이젤 제조위탁계약]] — Enagic 전제 계약 구조
