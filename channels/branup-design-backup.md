@@ -2,7 +2,7 @@
 title: "design-backup (구 branup-design-backup)"
 type: channel
 created: 2026-07-21
-updated: 2026-12-16
+updated: 2026-12-17
 tags: [channel, department, design, packaging]
 slack_channel_id: C0BFY92PQUF
 status: active
@@ -28,6 +28,13 @@ related_concepts: [concepts/에나지크-글로벌-물류-패키징-전략, conc
 | **참여 인물** | 디자인팀, Ashton |
 
 ## 최근 활동 요약
+
+### 2026-12-17 — **12-16 하루 채널 이벤트 0건 — 12-15 파일 업로드 이후 변동 없음** (메시지 0건 · 파일 0건 · Canvas 0)
+
+- **12-16(수) 30시간 창(12-15 23:01~12-17 05:01 KST) 신규 메시지 0건 · 신규 파일 0건.** 240시간 창 파일 1건은 12-15 `00.덧방스티커-품목.ai`(기수록)뿐이다. **사람 메시지 최신 = 12-15 17:52(노수민)** → 1일째 변동 없음.
+- 🟦 **Canvas 누적 23건(신규 0)** — 최신은 12-15 14:53 편집분(노수민, `F0C9T2LAVUL`). **북마크 0건**.
+- 📌 **12-16 대시보드에는 이 채널의 산출물을 인용하는 업무가 0건** — 12-15 `00.덧방스티커-품목.ai`의 신제품명 2종(`PERFECT TREATMENT` 01 · `PERFECT ESSENCE` 02 · `HIGH PERFECTION SILKY GLOSS`)을 다룬 신규 레코드가 없다. 신규 10건은 아이젤 계약 검토·출고 물량·정육공방 원가·클로브 증빙 라인이다.
+- 🔗 [[concepts/브랜업-업무-완료-판별|완료·삭제 판별 §43]] · [[raw/articles/slack-design-backup-20261215-deotbang-sticker-items|`00.덧방스티커-품목.ai` 판독 노트]]
 
 ### 2026-12-16 — **5일 만의 사람 메시지 + 25일 만의 파일: `00.덧방스티커-품목.ai`** — KANGEN BEAUTÉ 샘플 스티커 2종, 신제품명 등장 (메시지 1건 · 파일 1건 · Canvas 갱신 1)
 
