@@ -1,7 +1,7 @@
 ---
 title: TSonaX — 실시간 차트 분석 시스템
 created: 2026-07-15
-updated: 2026-12-18
+updated: 2026-12-19
 type: concept
 tags: [tech, developer, project, system, code, automation]
 sources: [branup-dashboard]
@@ -11,6 +11,7 @@ confidence: medium
 # TSonaX
 
 > Ashton(이향석)이 개발 중인 실시간 주가 차트 분석 시스템. C#/.NET 기반.
+> 🟢 **2026-12-19: 12일 정지 깨짐 — `feat/minichart-tf-series-reconnect` `4a7f1a7` → `1078515` (12-18 15:50).** 12-18 커밋 2건이 모두 **gateway 주식선물 축**이다: ① **`3770b9b`(10:18)** `feat(gateway): .dat 저장을 TR별·파일별로 — 주식선물 체결·호가(JC0/JH0) 저장 추가` — **19 files · +1,909/−145** · `gateway.ini [save]` 줄 단위 `파일=TR목록`(stock=US3,UPH · stockquote=US3,UH1 · stockfuture=JC0,JH0 · stockfuture_scope=near|all) · 파일 하나=저장기 하나 · **주식선물은 저장 전용**(공유메모리·FEED STALL 심박 제외) · 부팅 후 t8401(10초×2)로 종목을 받아 JC0/JH0 구독 · 링 합 상한 200MB · `[RawTickSaverStats]` · 리뷰 2회 CRITICAL/HIGH 0 · 변이 38건 RED ② **`1078515`(15:50)** `fix(gateway): 주식선물 판정을 신 KRX 파생 코드 체계(A=선물, D=스프레드)로` — 첫 실가동에서 t8401 3,175행 중 **5행만 선물**로 보고 1종목만 구독해 JC0/JH0 수신 0 → `IsFuture` 첫 글자 **`A`**(옛 `1` 유지) · 부팅 로그에 단축코드 첫 글자 분포 · 구독 수 < 기초자산 절반이면 Warn. HEAD·master는 **`4a7f1a7` 그대로**(미머지) · `howwow25/frontend` `8820a90` 무변동. ⚠️ **같은 푸시에 12-10 커밋 2건(`837be35` xingAPI 설치 폴더 직접 로드 · `c5732d9` hts-harness 구간 지연 계측)이 함께 올라왔다** — 원격 ref가 12-17까지 `4a7f1a7`이었으므로 **'12일 정지'는 로컬 커밋 미푸시였다**(12-05 `howwow25/frontend` 정정과 같은 관측 맹점). 잔여 2항(실시세 임계값 검증 · NXT 세션 정책 9.5절)은 **여전히 진척 0** — 12-18 작업은 새 축(주식선물 저장)이다.
 > 🔴 **2026-12-18: 신규 커밋 0(11일째) — 커밋 없이 11일째.** `git ls-remote git@github.com:eekek74/TSonaX.git` 실측: HEAD·master·`feat/minichart-tf-series-reconnect` **전부 `4a7f1a7`**(12-07 17:11) · `howwow25/frontend` **`8820a90`**(12-04 17:05) · PR refs 3건 — **7 ref 전건 무변동**. **12-17 대시보드는 API 미관측**(8800 타임아웃·포털 401)이라 업무 축 변동은 확인 불가. 프로젝트 `[TSonaX] 대표님 추가 지표 구현` 연결 업무는 **13일째 0건**(12-17 스냅샷 기준). 잔여 2항(실시세 임계값 검증 · NXT 세션 정책 9.5절) 진척 0.
 > 🔴 **2026-12-17: 신규 커밋 0(10일째) — 개장일 3일(12-14·12-15·12-16) 연속 커밋 없음.** `git ls-remote git@github.com:eekek74/TSonaX.git` 실측: HEAD·master·`feat/minichart-tf-series-reconnect` **전부 `4a7f1a7`**(12-07 17:11) · `howwow25/frontend` **`8820a90`**(12-04 17:05) · PR refs 3건 — **7 ref 전건 무변동**. 12-16(수) 대시보드는 **완료 9 · 실등록 10 · 연장 1 · 삭제 1, 경과 44→45**로 움직였으나 `[TSonaX]`·`[Toffer]` 항목은 **0건**이고, 프로젝트 `[TSonaX] 대표님 추가 지표 구현` 연결 업무는 **12일째 0건**. 잔여 2항(실시세 임계값 검증 · NXT 세션 정책 9.5절) 진척 0.
 > 🔴 **2026-12-16: 신규 커밋 0(9일째) — 개장일 이틀(12-14·12-15)에도 커밋이 없다.** `git ls-remote git@github.com:eekek74/TSonaX.git` 실측: HEAD·master·`feat/minichart-tf-series-reconnect` **전부 `4a7f1a7`**(12-07 17:11) · `howwow25/frontend` **`8820a90`**(12-04 17:05) · PR refs 3건 — **7 ref 전건 무변동**. 12-15(화) 대시보드는 **완료 3(16:34 강경철 일괄) · 실등록 4 · 연장 9 · 삭제 0, 경과 45→44**로 움직였으나 `[TSonaX]`·`[Toffer]` 항목은 **0건**이고, 프로젝트 `[TSonaX] 대표님 추가 지표 구현` 연결 업무는 **11일째 0건**(`project_id` 미지정 **100/101**). 잔여 2항(실시세 임계값 검증 · NXT 세션 정책 9.5절) 진척 0.
@@ -58,6 +59,7 @@ confidence: medium
 | ~~[TSonaX] 대표님 추가 지표 요구사항 분석 → 프로젝트 기간 측정~~ (#841) | 이향석 | (12-03) | **✅ 완료 (12-06 22:04)** | **+3일 지연 완료** |
 
 ## 연혁
+- **2026-12-19 (토, 12-18 활동 반영)** — 🟢 **신규 커밋 4건: `feat/minichart-tf-series-reconnect` `4a7f1a7` → `1078515`(12-18 15:50) — 12일 정지가 깨졌다.** 12-18 커밋은 **gateway 주식선물 `.dat` 저장 축** 2건: `3770b9b`(10:18) `.dat 저장을 TR별·파일별로 — 주식선물 체결·호가(JC0/JH0) 저장 추가`(19 files · +1,909/−145 · 변이 38건 RED · 리뷰 2회 CRITICAL/HIGH 0) · `1078515`(15:50) `IsFuture` 를 신 KRX 파생 코드 체계(**첫 글자 `A`=선물, `D`=스프레드**)로 교정(첫 실가동 t8401 3,175행 중 5행만 선물로 판정 → JC0/JH0 수신 0이 원인). **같은 푸시에 12-10 커밋 2건이 늦게 올라왔다** — `837be35`(xingAPI 설치 폴더 직접 로드) · `c5732d9`(hts-harness 구간 지연 계측, 73 files +6,174/−422) → **12-10에 이미 커밋은 있었고 미푸시였다**(원격 기준 '11일 정지'가 과대 계상됐을 가능성 — 12-05 정정 유형). HEAD·master `4a7f1a7` · `howwow25/frontend` `8820a90` 무변동 = **미머지**. 잔여 2항(**실시세 임계값 검증** · **NXT 세션 정책 9.5절**) 진척 0. 대시보드 `[TSonaX]` 연결 업무는 12-17 스냅샷 기준 **13일째 0건**(12-18은 API 미관측 2일째로 확인 불가).
 - **2026-12-18 (금, 12-17 활동 반영)** — 🔴 **신규 커밋 0건(11일째) · 대시보드 연결 업무 0건(13일째, 12-17 스냅샷 기준).** `git ls-remote git@github.com:eekek74/TSonaX.git` 실측: HEAD·master·`feat/minichart-tf-series-reconnect` 전부 **`4a7f1a7`**(12-07 17:11) · `howwow25/frontend` **`8820a90`**(12-04 17:05) · PR refs 3건 — **7 ref 전건 무변동**.
   - 📌 **12-17(목) 대시보드 API 미관측** — `toffer.co.kr:8800` TCP 타임아웃 · `/branup/branup-watcher/api/*` 401 · 정적 `TASKS_DATA` 폴백 소멸(→ [[concepts/브랜업-업무-완료-판별|판별 §44]]). `[TSonaX]` 항목 변동 여부는 **복구 후 확인 필요**.
   - 📌 **12-17 Slack은 55일 만에 `#뷰티-프로젝트`에 줄리어스 미팅 회의록(8p)이 올라왔지만**, 신제품 로드맵·인증·박스 검수 라인이며 TSonaX와는 무관하다(→ [[concepts/줄리어스-대표-미팅-20261217|줄리어스 대표 미팅 (2026-12-17)]]).

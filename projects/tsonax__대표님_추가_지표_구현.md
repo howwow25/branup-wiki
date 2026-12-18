@@ -1,7 +1,7 @@
 ---
 title: [TSonaX] 대표님 추가 지표 구현
 created: 2026-12-06
-updated: 2026-12-17
+updated: 2026-12-19
 type: project
 tags: [project, 계획]
 sources: [branup-dashboard]
@@ -26,6 +26,13 @@ confidence: high
 
 
 ## 📋 최근 활동
+
+
+### 2026-12-18 (12-17 활동 반영)
+- 🟢 **git 신규 커밋 4건 — 12일 정지 깨짐.** `feat/minichart-tf-series-reconnect` **`4a7f1a7` → `1078515`**(12-18 15:50): `3770b9b`(10:18) gateway **주식선물 JC0/JH0 `.dat` 저장** · `1078515`(15:50) `IsFuture` **신 KRX 파생 코드 체계(첫 글자 `A`=선물, `D`=스프레드)** 교정. **12-10 커밋 2건(`837be35`·`c5732d9`)도 이번 푸시에 포함** → 원격 ref만 보던 종전 '11일 정지'는 **미푸시 로컬 커밋**을 놓친 것일 수 있다.
+- 📌 **잔여 2항은 진척 0** — 실시세 임계값 검증 · NXT 세션 정책 9.5절. 12-18 작업은 **새 축(주식선물 저장)** 이다. HEAD·master `4a7f1a7` 무변동(브랜치 미머지).
+- 🔴 **대시보드 API 미관측 2일째** — 프로젝트 연결 업무 **13일째 0건**(12-17 스냅샷 기준), '계획'·담당 미지정 유지.
+- 🔗 [[concepts/tsonax|TSonaX]] · [[concepts/브랜업-업무-완료-판별|완료·삭제 판별 §45]]
 
 ### 2026-12-17 (12-16 활동 반영)
 - 🔴 **git 신규 커밋 0건(10일째)** — `git ls-remote origin` 7 ref 전건 무변동: HEAD·master·`feat/minichart-tf-series-reconnect` **`4a7f1a7`**(12-07 17:11) · `howwow25/frontend` `8820a90`(12-04) · PR 3건. 잔여 2항(실시세 임계값 검증 · NXT 세션 정책 9.5절) 진척 0.
