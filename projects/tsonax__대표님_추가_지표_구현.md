@@ -1,7 +1,7 @@
 ---
 title: [TSonaX] 대표님 추가 지표 구현
 created: 2026-12-06
-updated: 2026-12-19
+updated: 2026-12-20
 type: project
 tags: [project, 계획]
 sources: [branup-dashboard]
@@ -27,6 +27,12 @@ confidence: high
 
 ## 📋 최근 활동
 
+
+
+### 2026-12-19 (12-18 활동 반영)
+- ⚪ **git 신규 커밋 0건** — `feat/minichart-tf-series-reconnect` **`1078515`** 유지(마지막 커밋 12-18 15:50) · master `4a7f1a7` · `howwow25/frontend` `8820a90`. 12-19(토) 휴장.
+- 🔴 **대시보드 API 미관측 3일째** — 프로젝트 연결 업무 **확인 불가**(12-17 스냅샷 기준 **13일째 0건**), '계획'·담당 미지정 유지.
+- 🔗 [[concepts/tsonax|TSonaX]] · [[concepts/브랜업-업무-완료-판별|완료·삭제 판별 §46]]
 
 ### 2026-12-18 (12-17 활동 반영)
 - 🟢 **git 신규 커밋 4건 — 12일 정지 깨짐.** `feat/minichart-tf-series-reconnect` **`4a7f1a7` → `1078515`**(12-18 15:50): `3770b9b`(10:18) gateway **주식선물 JC0/JH0 `.dat` 저장** · `1078515`(15:50) `IsFuture` **신 KRX 파생 코드 체계(첫 글자 `A`=선물, `D`=스프레드)** 교정. **12-10 커밋 2건(`837be35`·`c5732d9`)도 이번 푸시에 포함** → 원격 ref만 보던 종전 '11일 정지'는 **미푸시 로컬 커밋**을 놓친 것일 수 있다.
