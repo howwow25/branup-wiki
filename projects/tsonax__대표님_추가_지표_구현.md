@@ -1,7 +1,7 @@
 ---
 title: [TSonaX] 대표님 추가 지표 구현
 created: 2026-12-06
-updated: 2026-12-20
+updated: 2026-12-21
 type: project
 tags: [project, 계획]
 sources: [branup-dashboard]
@@ -28,6 +28,12 @@ confidence: high
 ## 📋 최근 활동
 
 
+
+
+### 2026-12-20 (12-19 활동 반영)
+- ⚪ **git 신규 커밋 0건** — `feat/minichart-tf-series-reconnect` **`1078515`** 유지(마지막 커밋 12-18 15:50) · master `4a7f1a7` · `howwow25/frontend` `8820a90`. 12-19·12-20 주말 2일 휴장.
+- 🔴 **대시보드 API 미관측 4일째(96h)** — 프로젝트 연결 업무 **확인 불가**(12-17 스냅샷 기준 **13일째 0건**), '계획'·담당 미지정 유지.
+- 🔗 [[concepts/tsonax|TSonaX]] · [[concepts/브랜업-업무-완료-판별|완료·삭제 판별 §47]]
 
 ### 2026-12-19 (12-18 활동 반영)
 - ⚪ **git 신규 커밋 0건** — `feat/minichart-tf-series-reconnect` **`1078515`** 유지(마지막 커밋 12-18 15:50) · master `4a7f1a7` · `howwow25/frontend` `8820a90`. 12-19(토) 휴장.
