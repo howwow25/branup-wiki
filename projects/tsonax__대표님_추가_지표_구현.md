@@ -1,7 +1,7 @@
 ---
 title: [TSonaX] 대표님 추가 지표 구현
 created: 2026-12-06
-updated: 2026-12-22
+updated: 2026-12-23
 type: project
 tags: [project, 계획]
 sources: [branup-dashboard]
@@ -28,6 +28,11 @@ confidence: high
 ## 📋 최근 활동
 
 
+
+### 2026-12-23 (12-22 활동 반영)
+- 🔴 **git 신규 커밋 0건 — 개장일 2일 연속 무커밋 → '재정지' 확정** — `feat/minichart-tf-series-reconnect` **`1078515`** 유지(마지막 커밋 12-18 15:50 · 5일째 같은 SHA) · master `4a7f1a7` · `howwow25/frontend` `8820a90` · 7 ref 전건 무변동. 12-21·12-22 두 개장일 연속 0으로 종전 기준(이틀 연속 = 재정지) 충족. 잔여 2항(실시세 임계값 검증 · NXT 세션 정책 9.5절) 진척 0.
+- 🔴 **대시보드 API 미관측 6일째(144h)** — 프로젝트 연결 업무 **확인 불가**(12-17 스냅샷 기준 **13일째 0건**), '계획'·담당 미지정 유지.
+- 🔗 [[concepts/tsonax|TSonaX]] · [[concepts/브랜업-업무-완료-판별|완료·삭제 판별 §49]]
 
 ### 2026-12-22 (12-21 활동 반영)
 - 🔴 **git 신규 커밋 0건 — 개장일(12-21 월) 무커밋 1일째** — `feat/minichart-tf-series-reconnect` **`1078515`** 유지(마지막 커밋 12-18 15:50 · 4일째 같은 SHA) · master `4a7f1a7` · `howwow25/frontend` `8820a90` · 7 ref 전건 무변동. 이틀 연속 개장일 무커밋이면 '재정지' 계상(현재 1/2).

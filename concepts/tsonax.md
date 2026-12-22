@@ -1,7 +1,7 @@
 ---
 title: TSonaX — 실시간 차트 분석 시스템
 created: 2026-07-15
-updated: 2026-12-22
+updated: 2026-12-23
 type: concept
 tags: [tech, developer, project, system, code, automation]
 sources: [branup-dashboard]
@@ -11,7 +11,7 @@ confidence: medium
 # TSonaX
 
 > Ashton(이향석)이 개발 중인 실시간 주가 차트 분석 시스템. C#/.NET 기반.
-> 🔴 **2026-12-22: 신규 커밋 0 (12-21 월요일 · 개장일 무커밋 1일째).** `git ls-remote` 실측 7 ref 전건 무변동 — HEAD·master **`4a7f1a7`**(12-07) · `feat/minichart-tf-series-reconnect` **`1078515`**(12-18 15:50) · `howwow25/frontend` `8820a90`(12-04) · PR refs 3건. 12-18 커밋 2건 이후 토·일 휴장에 이어 **개장일(12-21)에도 커밋이 없다** — 이틀 연속 개장일 무커밋이면 '재정지'로 계상한다(1/2). 잔여 2항(**실시세 임계값 검증** · **NXT 세션 정책 9.5절**) 진척 0. 대시보드 API 미관측 5일째 → `[TSonaX]` 연결 업무 **확인 불가**(12-17 스냅샷 기준 13일째 0건).
+> 🔴 **2026-12-23: 신규 커밋 0 (12-22 화요일 · 개장일 2일 연속 무커밋 → '재정지' 확정).** `git ls-remote` 실측 7 ref 전건 무변동 — HEAD·master **`4a7f1a7`**(12-07) · `feat/minichart-tf-series-reconnect` **`1078515`**(12-18 15:50 · 5일째 같은 SHA · 마지막 커밋) · `howwow25/frontend` `8820a90`(12-04) · PR refs 3건. 12-18 커밋 2건 이후 **12-21·12-22 두 개장일 연속 커밋 0** — 종전 기준(개장일 이틀 연속 무커밋 = 재정지)대로 **재정지 확정**. 잔여 2항(**실시세 임계값 검증** · **NXT 세션 정책 9.5절**) 진척 0. 대시보드 API 미관측 6일째 → `[TSonaX]` 연결 업무 **확인 불가**(12-17 스냅샷 기준 13일째 0건).
 > ⚪ **2026-12-21: 신규 커밋 0 (12-20 일요일 · 주말 2일 무커밋).** `git ls-remote` 실측 7 ref 전건 무변동 — HEAD·master **`4a7f1a7`** · `feat/minichart-tf-series-reconnect` **`1078515`**(12-18 15:50) · `howwow25/frontend` `8820a90` · PR refs 3건. 12-18 커밋 2건 이후 **토·일 휴장**이므로 '정지'로 세지 않는다. **오늘(12-21 월)이 개장일 — 저녁 커밋 여부가 첫 관측점**. 잔여 2항(실시세 임계값 검증 · NXT 세션 정책 9.5절) 진척 0. 대시보드 API 미관측 4일째 → `[TSonaX]` 연결 업무 **확인 불가**(12-17 스냅샷 기준 13일째 0건).
 > ⚪ **2026-12-20: 신규 커밋 0 (12-19 토요일, 1일 무커밋).** `git ls-remote` 실측 7 ref 전건 무변동 — HEAD·master **`4a7f1a7`** · `feat/minichart-tf-series-reconnect` **`1078515`**(12-18 15:50) · `howwow25/frontend` `8820a90` · PR refs 3건. **토요일 휴장**이므로 커밋 가뭄으로 계상하지 않는다 — 다음 관측은 12-21(월) 개장일 저녁. 잔여 2항(실시세 임계값 검증 · NXT 세션 정책 9.5절) 진척 0. 대시보드 API 미관측 3일째 → `[TSonaX]` 연결 업무 **확인 불가**(12-17 스냅샷 기준 13일째 0건).
 > 🟢 **2026-12-19: 12일 정지 깨짐 — `feat/minichart-tf-series-reconnect` `4a7f1a7` → `1078515` (12-18 15:50).** 12-18 커밋 2건이 모두 **gateway 주식선물 축**이다: ① **`3770b9b`(10:18)** `feat(gateway): .dat 저장을 TR별·파일별로 — 주식선물 체결·호가(JC0/JH0) 저장 추가` — **19 files · +1,909/−145** · `gateway.ini [save]` 줄 단위 `파일=TR목록`(stock=US3,UPH · stockquote=US3,UH1 · stockfuture=JC0,JH0 · stockfuture_scope=near|all) · 파일 하나=저장기 하나 · **주식선물은 저장 전용**(공유메모리·FEED STALL 심박 제외) · 부팅 후 t8401(10초×2)로 종목을 받아 JC0/JH0 구독 · 링 합 상한 200MB · `[RawTickSaverStats]` · 리뷰 2회 CRITICAL/HIGH 0 · 변이 38건 RED ② **`1078515`(15:50)** `fix(gateway): 주식선물 판정을 신 KRX 파생 코드 체계(A=선물, D=스프레드)로` — 첫 실가동에서 t8401 3,175행 중 **5행만 선물**로 보고 1종목만 구독해 JC0/JH0 수신 0 → `IsFuture` 첫 글자 **`A`**(옛 `1` 유지) · 부팅 로그에 단축코드 첫 글자 분포 · 구독 수 < 기초자산 절반이면 Warn. HEAD·master는 **`4a7f1a7` 그대로**(미머지) · `howwow25/frontend` `8820a90` 무변동. ⚠️ **같은 푸시에 12-10 커밋 2건(`837be35` xingAPI 설치 폴더 직접 로드 · `c5732d9` hts-harness 구간 지연 계측)이 함께 올라왔다** — 원격 ref가 12-17까지 `4a7f1a7`이었으므로 **'12일 정지'는 로컬 커밋 미푸시였다**(12-05 `howwow25/frontend` 정정과 같은 관측 맹점). 잔여 2항(실시세 임계값 검증 · NXT 세션 정책 9.5절)은 **여전히 진척 0** — 12-18 작업은 새 축(주식선물 저장)이다.

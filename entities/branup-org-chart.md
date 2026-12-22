@@ -1,7 +1,7 @@
 ---
 title: 브랜업 조직도 (Branup Org Chart)
 created: 2026-07-15
-updated: 2026-12-12
+updated: 2026-12-23
 type: entity
 tags: [team, role, org, people]
 sources: [raw/articles/branup-ir-deck-20261012.md, channels/branup-design-backup]
@@ -59,6 +59,7 @@ confidence: medium
 | **정서현** | 재무실 / 실장 | rachel.j@branup.co.kr | 010-4965-2787 |
 
 - 관련 업무: `#44 nfc 명함 업체 컨택 후 발주`(노수민, 2026-06-27 마감 → **167일 경과**) — 명함 라인이 재개되면 이 3인이 대상이다. Source channels: [[channels/branup-design-backup]]
+- 🆕 **2026-12-22 09:45 정지수(`U0D03PX0BEU`)가 Slack 8개 채널에 동시 참여** — `뷰티-프로젝트`·`코스메틱-본부`·`브랜업-전체`·`업무에로사항`·`브랜업-에듀`·`브랜업-온보딩`·`브랜업-휴가`·`브랜업고문단-1억불만들기`. 발언·공지 없음 → **워크스페이스 신규 합류·채널 배정으로 추정**(확인 필요). → [[channels/브랜업-온보딩]] · [[channels/뷰티-프로젝트]]
 - 발주·인쇄 실무는 [[concepts/브랜업-업무-완료-판별|완료·삭제 판별 §37]] 참조(12-10 시점 대시보드 신규 업무 0건).
 
 ## 주요 협력사
