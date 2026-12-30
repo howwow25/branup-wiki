@@ -1,7 +1,7 @@
 # Wiki Index
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
-> Last updated: 2026-12-30 | Total pages: 70 (channels 11 · entities 18 · concepts 27 · projects 14)
+> Last updated: 2026-12-31 | Total pages: 71 (channels 11 · entities 18 · concepts 28 · projects 14)
 
 ## Channels (Slack 채널별 지식 허브)
 
@@ -52,6 +52,7 @@
 
 ## Concepts (개념·주제)
 
+- [[concepts/브랜업-워크스페이스-v2|BRANUP Workspace V2 (업무 대시보드)]] — **신규(12-31)**. 노수민이 12-30 `design-backup` 에 게시한 `chatgpt.site` 배포 업무 대시보드 V2. 실측: 사용자 9·퇴사자 15·프로젝트 2·업무 6(완료 1)·일정 5·공지 3·출퇴근 129건, **`/api/state` 무인증 조회 가능**. `[명함주문] 홍준우님 명함주문`(12-28 채널 메시지 후속) · `브랜업캠퍼스 홈페이지 제작` · `[바이탈리파인먼트] 신규론칭(3종)` 신설
 - [[integrated-weekly-strategy|통합주간전략 자동화]] — AI 기반 주간 업무 자동 취합·대시보드화 구상
 - [[slack-adoption|Slack 도입 및 내재화]] — 브랜업 Slack 전환 과정, 대표 피드백, 과제
 - [[aizel-meeting-2026-07-14|아이젤 미팅 회의록 (2026-07-14)]] — 부자재 검수, 신규 포트폴리오 5종, 물량 전망

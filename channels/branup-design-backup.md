@@ -2,7 +2,7 @@
 title: "design-backup (구 branup-design-backup)"
 type: channel
 created: 2026-07-21
-updated: 2026-12-30
+updated: 2026-12-31
 tags: [channel, department, design, packaging]
 slack_channel_id: C0BFY92PQUF
 status: active
@@ -28,6 +28,15 @@ related_concepts: [concepts/에나지크-글로벌-물류-패키징-전략, conc
 | **참여 인물** | 디자인팀, Ashton |
 
 ## 최근 활동 요약
+
+### 2026-12-31 — **노수민이 `BRANUP Workspace V2` 링크 2회 게시 (12:18·12:35) — 새 업무 대시보드 프로토타입** (메시지 2건 · 파일 0건 · Canvas 0)
+
+- **12-30(수) 12:18·12:35 KST 노수민(SueminNoh, `U0BFDSSR9PZ`)** — 텍스트 없이 **같은 URL 2회**: `https://branup-workspace.nostressmin.chatgpt.site/` (블록 ID 동일 `fzn0L` · 스레드 0 · 파일 0 → 중복 게시 또는 편집). **12-28 두 건(명함·슬리브) 이후 이틀 만**의 사람 메시지이며, 이 채널 발화는 12-15 이후 **계속 노수민 단독**이다.
+- 🧪 **링크 실측(12-31 05:00 KST):** `<title>BRANUP Workspace V2 — 업무 대시보드</title>` · HTML 2,528 bytes · `app.js` 77,324 bytes + 위젯 모듈 8종 · CSS 14종 · Cloudflare(`chatgpt.site`) · `noindex`. API `/api/session`·`/api/state`·`/api/actions`·`/api/export`.
+- ⚠️ **`/api/state` 가 무인증으로 전체 상태를 반환**(200 · 49,148 bytes · `authenticated:false` 인데도 재직 9명·퇴사자 15명·프로젝트 2·업무 6·일정 5·공지 3·출퇴근 **129건** 노출) → **[[concepts/브랜업-워크스페이스-v2]]** 신설.
+- 📌 이 채널 최신 사람 메시지 = **12-30 12:35**(노수민). 대시보드(V1) 대응 업무는 확인 불가(API 미관측 14일째).
+- 🟦 Canvas 23건(신규 0, 최신 12-14 14:19) · 북마크 0건 · 파일 0건.
+- 🔗 [[concepts/브랜업-워크스페이스-v2|BRANUP Workspace V2]] · [[channels/뷰티-프로젝트|뷰티-프로젝트 12-30 절]] · [[concepts/브랜업-업무-완료-판별|완료·삭제 판별 §57]]
 
 ### 2026-12-30 — **12-29(화) 채널 이벤트 0건 — 복귀 다음 날 다시 0** (메시지 0건 · 파일 0건 · Canvas 0)
 

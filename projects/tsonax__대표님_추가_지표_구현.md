@@ -1,7 +1,7 @@
 ---
 title: [TSonaX] 대표님 추가 지표 구현
 created: 2026-12-06
-updated: 2026-12-30
+updated: 2026-12-31
 type: project
 tags: [project, 계획]
 sources: [branup-dashboard]
@@ -26,6 +26,13 @@ confidence: high
 
 
 ## 📋 최근 활동
+
+### 2026-12-31 (12-30 활동 반영)
+- 🔴 **git 신규 커밋 0건 — 12-30(수) 개장일도 무커밋 → 개장일 4일 연속 0.** 12-24·12-28·12-29·12-30 네 개장일이 모두 비어 **'재정지' 유지**.
+- `git ls-remote origin` 7 ref 전건 무변동: `feat/minichart-tf-series-reconnect` **`00b8b19`**(12-23 13:13:54 · 9일째 같은 SHA) · master `4a7f1a7`(12-07) · `howwow25/frontend` `8820a90`(12-04). 브랜치가 master 대비 **13 커밋 앞섬**(미머지).
+- 📌 **잔여 2항 진척 0** — 실시세 임계값 검증 · NXT 세션 정책 9.5절. 기준선 **FAIL S6(gen2 34.1/h)** · 미측정 **S3·S4·S9**. **RED10 화면 지표 이식은 착수 예정일(12-28) 포함 사흘째 미착수** — 오늘 12-31은 계획서 v1.2의 **본사 이사 휴무**.
+- 🔴 **대시보드 API 미관측 14일째(336h)** — 프로젝트 연결 업무 확인 불가(12-17 스냅샷 기준 **19일째 0건**). `/branup/branup-watcher/*` 가 오늘 **503**(전일 401)으로 앱 다운 상태.
+- 🔗 [[concepts/tsonax|TSonaX]] · [[concepts/브랜업-업무-완료-판별|완료·삭제 판별 §57]]
 
 
 
